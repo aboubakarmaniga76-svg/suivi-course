@@ -1,0 +1,17 @@
+{
+  "name": "Suivi de Course",
+  "short_name": "Suivi Course",
+  "description": "Chronomètre de course avec GPS, allure, distance et fréquence cardiaque.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F1C2E",
+  "theme_color": "#C8442F",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
